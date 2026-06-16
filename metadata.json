@@ -1,0 +1,6 @@
+{
+  "name": "PDF Document Q&A",
+  "description": "An elegant document reader and Q&A engine that answers questions about uploaded PDFs and novels using Gemini 3.5 Flash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
